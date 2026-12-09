@@ -1,5 +1,37 @@
 # Changelog
 
+## [0.7.0](https://github.com/fudio101/garmin_mcp/compare/0.6.2...0.7.0) (2026-12-09)
+
+
+### Features
+
+* **analysis:** add sensor health, record stride, and named Garmin fields to get_activity_fit_messages ([#492](https://github.com/fudio101/garmin_mcp/issues/492)) ([3a74744](https://github.com/fudio101/garmin_mcp/commit/3a747445e6194f7acb8992057646d15f9b308b30))
+* **nutrition:** return daily goals from get_nutrition_summary_between_dates ([#511](https://github.com/fudio101/garmin_mcp/issues/511)) ([d0206fa](https://github.com/fudio101/garmin_mcp/commit/d0206fa354f3cca9088611b839fda54ab1380a5d))
+
+
+### Bug Fixes
+
+* **activities:** reject negative pagination offsets ([#484](https://github.com/fudio101/garmin_mcp/issues/484)) ([d024848](https://github.com/fudio101/garmin_mcp/commit/d024848f0976480f567c6b6dcc56341d90287ee1))
+* **analysis:** end climbs at the first flat sample ([#500](https://github.com/fudio101/garmin_mcp/issues/500)) ([019ad51](https://github.com/fudio101/garmin_mcp/commit/019ad51b26af1fcebb7883cc590a0780ea7643a1))
+* **analysis:** keep running subtypes like virtual_run in get_power_duration_curve ([#519](https://github.com/fudio101/garmin_mcp/issues/519)) ([a835972](https://github.com/fudio101/garmin_mcp/commit/a8359725c104b413bd6972e095a00f05e55c81fc))
+* **analysis:** look up W/kg weigh-in by the ride's local date, not its UTC date ([#518](https://github.com/fudio101/garmin_mcp/issues/518)) ([660e9d9](https://github.com/fudio101/garmin_mcp/commit/660e9d9681f2ddda1780f1bb89355876b44ad1b7))
+* **analysis:** time-weight climb averages ([#501](https://github.com/fudio101/garmin_mcp/issues/501)) ([c8e6233](https://github.com/fudio101/garmin_mcp/commit/c8e6233531fecc563e629893bf7e9a91787b3a95))
+* **analysis:** time-weight grade bucket averages ([#497](https://github.com/fudio101/garmin_mcp/issues/497)) ([06ebb14](https://github.com/fudio101/garmin_mcp/commit/06ebb149ee8bebc9d7ff69c39b7e39c248453533))
+* **analysis:** time-weight temperature summaries ([#503](https://github.com/fudio101/garmin_mcp/issues/503)) ([8b8da79](https://github.com/fudio101/garmin_mcp/commit/8b8da795b940c08807f96fc83d80494e81f377e8))
+* **analysis:** weight heart rate drift by recorded time ([#496](https://github.com/fudio101/garmin_mcp/issues/496)) ([a2a4a33](https://github.com/fudio101/garmin_mcp/commit/a2a4a3323be1c781518029ae48a6ffee297c17c7))
+* **auth-cli:** report unreadable GARMIN_EMAIL_FILE/GARMIN_PASSWORD_FILE instead of crashing ([#521](https://github.com/fudio101/garmin_mcp/issues/521)) ([3b9d307](https://github.com/fudio101/garmin_mcp/commit/3b9d3074664e7089eb94ee9e20f947d5a1139207))
+* **auth:** don't report a network outage during token login as rejected tokens ([#520](https://github.com/fudio101/garmin_mcp/issues/520)) ([545c6ab](https://github.com/fudio101/garmin_mcp/commit/545c6abd171da0befd491d0d36277787590056c4))
+* **courses:** preserve explicit zero detail metrics ([#483](https://github.com/fudio101/garmin_mcp/issues/483)) ([c4820fd](https://github.com/fudio101/garmin_mcp/commit/c4820fddf5a99af4f9bc4474e2e8392f56dbde8b))
+* **health:** exclude incomplete days from energy balance ([#505](https://github.com/fudio101/garmin_mcp/issues/505)) ([6924f98](https://github.com/fudio101/garmin_mcp/commit/6924f98f388bf4093ad82a3fbd04415e93ba2963))
+* **health:** ignore null heart-rate samples ([#482](https://github.com/fudio101/garmin_mcp/issues/482)) ([ed00780](https://github.com/fudio101/garmin_mcp/commit/ed007806653449ce5e51713fe751ea6e6ed9d5f7))
+* interpret write timestamps in the user's time zone (GARMIN_TZ) ([#444](https://github.com/fudio101/garmin_mcp/issues/444)) ([8358db9](https://github.com/fudio101/garmin_mcp/commit/8358db9d56a519317652468096f88cf0877d0988))
+* **tests:** validate registered tool calls in live server checks ([#471](https://github.com/fudio101/garmin_mcp/issues/471)) ([63dce5b](https://github.com/fudio101/garmin_mcp/commit/63dce5be145ce341843c2200f578d8e5049a5748))
+* **training:** don't relabel stale training-status records as new days in get_training_load_trend ([#517](https://github.com/fudio101/garmin_mcp/issues/517)) ([cd5c00d](https://github.com/fudio101/garmin_mcp/commit/cd5c00da8221b9d40e56f46411ed64ebefaa5ec4))
+* **training:** let get_vo2max_trend choose the running or cycling series ([#487](https://github.com/fudio101/garmin_mcp/issues/487)) ([f5b21e8](https://github.com/fudio101/garmin_mcp/commit/f5b21e88d11a9a19a5ed78715f89f442f7a2ea7c))
+* **workouts:** add the iterations endCondition to repeat groups that omit it ([#515](https://github.com/fudio101/garmin_mcp/issues/515)) ([01d240f](https://github.com/fudio101/garmin_mcp/commit/01d240fac1c7477baf47a842242ad4bbb7865337))
+* **workouts:** omit zero-length warmup and cooldown steps in run builders ([#516](https://github.com/fudio101/garmin_mcp/issues/516)) ([b84c2c3](https://github.com/fudio101/garmin_mcp/commit/b84c2c3ff51d54e244732ceb88f76f452959fbda))
+* **workouts:** retain calendar entry IDs from schedule responses ([#507](https://github.com/fudio101/garmin_mcp/issues/507)) ([4e6af45](https://github.com/fudio101/garmin_mcp/commit/4e6af459d1c576367a7972fd464901927c62dcb7))
+
 ## [0.6.2](https://github.com/fudio101/garmin_mcp/compare/0.6.1...0.6.2) (2026-11-02)
 
 
