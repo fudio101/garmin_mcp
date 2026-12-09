@@ -17,7 +17,7 @@ name: Release
 # for them). A manual run (workflow_dispatch) republishes the image of an
 # existing release tag and attaches the bundle if the release lacks it. A daily
 # run does step 1 and publishes only if that created a release, in case a push
-# (for example from Sync fork) started no run.
+# (for example an upstream sync) started no run.
 #
 # Releases created by release-please use GITHUB_TOKEN, which doesn't trigger
 # other workflows (no `on: release`, and merging the release PR starts no new
