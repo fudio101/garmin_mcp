@@ -15,6 +15,7 @@ mcpb/node_modules/
 
 # Virtual environments
 .env
+secrets/
 .venv/
 .uv-cache/
 *.log

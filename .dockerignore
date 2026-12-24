@@ -10,3 +10,6 @@
 
 **/__pycache__
 **/*.py[cod]
+
+# Already excluded by the allowlist; kept explicit so it stays that way.
+secrets/
