@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.8.0](https://github.com/fudio101/garmin_mcp/compare/0.7.0...0.8.0) (2026-12-24)
+
+
+### Features
+
+* **analysis:** add pause-aware time-weighted FIT bins ([#508](https://github.com/fudio101/garmin_mcp/issues/508)) ([10cba69](https://github.com/fudio101/garmin_mcp/commit/10cba698e47ebbdb42b066ff16e76ca21c2e3559))
+* **training:** add latest_measured_date to get_vo2max_trend ([#536](https://github.com/fudio101/garmin_mcp/issues/536)) ([a6c51ed](https://github.com/fudio101/garmin_mcp/commit/a6c51ed415e73d2a3bf369e526c28363458b196f))
+* **training:** read and update power zones and FTP ([#527](https://github.com/fudio101/garmin_mcp/issues/527)) ([43eab35](https://github.com/fudio101/garmin_mcp/commit/43eab3516b5c0f43451933f9b97f287ab0c29517))
+* **workouts:** add offline cycling workout preview ([#509](https://github.com/fudio101/garmin_mcp/issues/509)) ([1d65af2](https://github.com/fudio101/garmin_mcp/commit/1d65af211657ca17284712a9c6fc2c32e446731c))
+
+
+### Bug Fixes
+
+* **analysis:** report failed downloads in get_power_duration_curve ([#554](https://github.com/fudio101/garmin_mcp/issues/554)) ([2c3a4b0](https://github.com/fudio101/garmin_mcp/commit/2c3a4b0fcfaf7394f728f87c09ebd45a7981c374))
+* **ci:** harden package validation and local build hygiene ([#455](https://github.com/fudio101/garmin_mcp/issues/455)) ([60fa26b](https://github.com/fudio101/garmin_mcp/commit/60fa26b8718966bacf3db8623a4763a62cabcabc))
+* **health:** trust recoveryTime over a stale REACHED_ZERO phrase ([#522](https://github.com/fudio101/garmin_mcp/issues/522)) ([479a332](https://github.com/fudio101/garmin_mcp/commit/479a332f621787fc84123039c2abab5f4eb4a993))
+* **http:** treat a blank GARMIN_MCP_HOST as unset ([#552](https://github.com/fudio101/garmin_mcp/issues/552)) ([ccecde5](https://github.com/fudio101/garmin_mcp/commit/ccecde5e9ff2e931c1e3261ec3b008e518a8e9cd))
+* **workouts:** don't flag null segment poolLength in validate_workout_structure ([#534](https://github.com/fudio101/garmin_mcp/issues/534)) ([2044473](https://github.com/fudio101/garmin_mcp/commit/204447382b561dccb2ceadf5a9e99d6b823b544f))
+
 ## [0.7.0](https://github.com/fudio101/garmin_mcp/compare/0.6.2...0.7.0) (2026-12-09)
 
 
