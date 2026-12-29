@@ -17,8 +17,12 @@ ADDITIVE_TOOLS = frozenset(
         "add_body_composition",
         "add_gear_to_activity",
         "add_hydration_data",
+        "add_jet_lag_trip",
         "add_weigh_in",
         "add_weigh_in_with_timestamps",
+        "copy_workout",
+        "create_calendar_event",
+        "create_calendar_note",
         "create_custom_food",
         "create_manual_activity",
         "create_run_interval_workout",
@@ -31,6 +35,7 @@ ADDITIVE_TOOLS = frozenset(
         "log_food",
         "push_workout_to_device",
         "request_reload",
+        "schedule_training_plan",
         "schedule_week",
         "schedule_workout",
         "schedule_workouts",
@@ -50,9 +55,13 @@ ADDITIVE_TOOLS = frozenset(
 DESTRUCTIVE_TOOLS = frozenset(
     {
         "delete_activity",
+        "delete_calendar_event",
+        "delete_calendar_note",
         "delete_course",
         "delete_custom_food",
         "delete_food_log",
+        "delete_jet_lag_trip",
+        "delete_training_plan",
         "delete_weigh_ins",
         "delete_workout",
         "delete_workouts",
@@ -67,13 +76,18 @@ DESTRUCTIVE_TOOLS = frozenset(
         "set_activity_feel",
         "set_activity_name",
         "set_activity_type",
+        "set_course_privacy",
         "set_heart_rate_zones",
         "set_power_zones",
         "set_nutrition_daily_settings",
         "set_perceived_effort",
         "unschedule_workout",
         "unschedule_workouts",
+        "update_calendar_event",
+        "update_calendar_note",
         "update_custom_food",
+        "update_jet_lag_trip",
+        "update_workout",
     }
 )
 
@@ -82,7 +96,16 @@ DESTRUCTIVE_TOOLS = frozenset(
 # arguments. Batch scheduling can also upload an inline workout, so it is
 # intentionally excluded even though its existing-workout path is guarded.
 IDEMPOTENT_TOOLS = frozenset(
-    {"reschedule_workout", "schedule_week", "schedule_workout"}
+    {
+        "reschedule_workout",
+        "schedule_week",
+        "schedule_workout",
+        "set_course_privacy",
+        "update_calendar_event",
+        "update_calendar_note",
+        "update_jet_lag_trip",
+        "update_workout",
+    }
 )
 
 
@@ -126,6 +149,7 @@ READ_ONLY_TOOLS = frozenset(
         "get_body_battery_events",
         "get_body_composition",
         "get_calendar_events",
+        "get_calendar_notes",
         "get_course_details",
         "get_courses",
         "get_custom_food_serving_units",
@@ -139,6 +163,8 @@ READ_ONLY_TOOLS = frozenset(
         "get_device_solar_data",
         "get_devices",
         "get_earned_badges",
+        "get_ecg_recording",
+        "get_ecg_recordings",
         "get_endurance_score",
         "get_energy_balance",
         "get_fitnessage_data",
@@ -155,8 +181,11 @@ READ_ONLY_TOOLS = frozenset(
         "get_hrv_trend",
         "get_hydration_data",
         "get_inprogress_virtual_challenges",
+        "get_jet_lag_status",
+        "get_jet_lag_trips",
         "get_lactate_threshold",
         "get_lifestyle_logging_data",
+        "get_lifestyle_logging_range",
         "get_menstrual_calendar_data",
         "get_menstrual_data_for_date",
         "get_morning_training_readiness",
@@ -194,6 +223,7 @@ READ_ONLY_TOOLS = frozenset(
         "get_training_load_balance",
         "get_training_load_trend",
         "get_training_plan_workouts",
+        "get_training_plans",
         "get_training_readiness",
         "get_training_status",
         "get_unit_system",
@@ -208,6 +238,7 @@ READ_ONLY_TOOLS = frozenset(
         "get_workout_by_id",
         "get_workouts",
         "search_foods",
+        "search_training_plans",
     }
 )
 
