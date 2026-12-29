@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.9.0](https://github.com/fudio101/garmin_mcp/compare/0.8.0...0.9.0) (2026-12-29)
+
+
+### Features
+
+* **calendar:** create, update and delete events and notes ([#529](https://github.com/fudio101/garmin_mcp/issues/529)) ([17069dd](https://github.com/fudio101/garmin_mcp/commit/17069dd06f11cc200821b5d31987eececb5e2452))
+* **courses:** add set_course_privacy tool to change course visibility ([#539](https://github.com/fudio101/garmin_mcp/issues/539)) ([9df0e2c](https://github.com/fudio101/garmin_mcp/commit/9df0e2cfa7b015a16fb3b41ba8c8ddbd3d949ce0))
+* **ecg:** add ECG App recording tools ([#490](https://github.com/fudio101/garmin_mcp/issues/490)) ([824c0c5](https://github.com/fudio101/garmin_mcp/commit/824c0c5ae71fe0b5eb1672bcbbcdf84b05ad796b))
+* **health:** add get_lifestyle_logging_range ([#558](https://github.com/fudio101/garmin_mcp/issues/558)) ([2143a4f](https://github.com/fudio101/garmin_mcp/commit/2143a4fc2a72cc3185fe6935ca96c7d37fc30298))
+* **jet-lag:** add Jet Lag Adviser trips and guidance ([#528](https://github.com/fudio101/garmin_mcp/issues/528)) ([b3114be](https://github.com/fudio101/garmin_mcp/commit/b3114be30f593e7010088c2419fbe641b65c78a6))
+* **nutrition:** let set_nutrition_daily_settings toggle auto calorie adjustment ([#543](https://github.com/fudio101/garmin_mcp/issues/543)) ([966856e](https://github.com/fudio101/garmin_mcp/commit/966856ece53c30ad7a11af6b7124d4b4084d3d2d))
+* **training:** add opt-in scale_floors to set_power_zones ([#563](https://github.com/fudio101/garmin_mcp/issues/563)) ([6c6c937](https://github.com/fudio101/garmin_mcp/commit/6c6c93790c5290cc658018e7340762e7fafd5986))
+* **workouts:** edit and copy workouts, schedule training plans ([#530](https://github.com/fudio101/garmin_mcp/issues/530)) ([c794c4a](https://github.com/fudio101/garmin_mcp/commit/c794c4a545b928fef5c076852127461fa9cfa981))
+
+
+### Bug Fixes
+
+* **analysis:** label FIT UTC timestamps, name BLE sensor types, note multi-index sensors ([#535](https://github.com/fudio101/garmin_mcp/issues/535)) ([22d5200](https://github.com/fudio101/garmin_mcp/commit/22d52001978401375f2116891329d824e0e5aa21))
+* **health:** say whether a failed health write may have been saved ([#560](https://github.com/fudio101/garmin_mcp/issues/560)) ([40882de](https://github.com/fudio101/garmin_mcp/commit/40882de7bd5cfcf06bc35219d139e061e8bd6b17))
+* **health:** use GARMIN_TZ to decide which day is today ([#559](https://github.com/fudio101/garmin_mcp/issues/559)) ([f749982](https://github.com/fudio101/garmin_mcp/commit/f7499824018bf80201a20055d00e6c7b23a902d3))
+* **server:** change stdout newlines in place on Windows ([#562](https://github.com/fudio101/garmin_mcp/issues/562)) ([938a27f](https://github.com/fudio101/garmin_mcp/commit/938a27f765106f085fb3337a87edb87874031311))
+* **tools:** validate ids and dates before they reach Garmin URL paths ([#549](https://github.com/fudio101/garmin_mcp/issues/549)) ([dd4ee8f](https://github.com/fudio101/garmin_mcp/commit/dd4ee8f393298a57c608094425216e322b5fa682))
+* **workouts:** report GraphQL errors instead of an empty schedule ([#564](https://github.com/fudio101/garmin_mcp/issues/564)) ([af5e75d](https://github.com/fudio101/garmin_mcp/commit/af5e75d2322c028ba69772672d3de77263239bd4))
+
 ## [0.8.0](https://github.com/fudio101/garmin_mcp/compare/0.7.0...0.8.0) (2026-12-24)
 
 
